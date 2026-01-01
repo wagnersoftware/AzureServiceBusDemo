@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ServiceBusConsumer1/ServiceBusConsumer1.csproj" />
+  <Project Path="ServiceBusConsumer2/ServiceBusConsumer2.csproj" />
+  <Project Path="ServiceBusProducer/ServiceBusProducer.csproj" />
+</Solution>
